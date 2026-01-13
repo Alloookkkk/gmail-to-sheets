@@ -1,0 +1,12 @@
+# Ignore credentials and secrets
+credentials/
+token.pickle
+processed_emails.txt
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment (if any)
+venv/
+.env
